@@ -1,0 +1,38 @@
+﻿# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# Unity generated project files
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Unity generated files
+sysinfo.txt
+MemoryCaptures/
+Recordings/
+
+# Asset Store tools
+Assets/AssetStoreTools*
+
+# Addressables generated files
+/[Aa]ssets/Addressables_Temp*
+
+# Crash reports
+/[Cc]rashReportClient/
