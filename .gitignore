@@ -36,3 +36,6 @@ Assets/AssetStoreTools*
 
 # Crash reports
 /[Cc]rashReportClient/
+
+# AI tool snapshots
+.snapshots/
